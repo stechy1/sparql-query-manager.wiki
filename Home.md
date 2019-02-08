@@ -4,6 +4,6 @@ Vítejte na wiki stránkách aplikace pro správu SPARQL dotazů.
 
 Níže najdete veškeré informace o aplikaci v příjemné a přehledné formě.
 
-* [Nový dotaz]()
+* [Nový dotaz](https://github.com/stechy1/sparql-query-manager/wiki/Nový-dotaz)
 * [Editace dotazu]()
 * [Prohlížení / správa dotazů]()

@@ -1,5 +1,3 @@
-# Nový dotaz
-
 Tvorba nového dotazu se skládá z pěti částí:
 1. nastavení názvu dotazu
 2. nastavení endpointu a popisu dotazu

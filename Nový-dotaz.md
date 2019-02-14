@@ -1,21 +1,8 @@
-Tvorba nového dotazu se skládá z pěti částí:
-1. nastavení názvu dotazu
-2. nastavení endpointu a popisu dotazu
-3. přiřazení tagů novému endpointu
-4. vložení vlastního obsahu dotazu
-5. nastavení výchozích hodnot proměnných v dotazu
+Po stisku tlačítka "nový dotaz" se založí nový prázdný dotaz, který dostane vyplněné pouze svoje ID. 
 
-## Nastavení názvu dotazu
-![Nastavení názvu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_new_name.png)
+![První krok pro založení nového dotazu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_browser_new_step_1.png)
 
-## Nastavení endpointu a popisu dotazu
-![Nastavení endpointu a popisu dotazu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_new_information.png)
 
-## Přiřazení tagů novému endpointu
-![Přiřazení tagů novému endpointu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_new_tags.png)
+S tímto ID se provede přesměrování do editačního okna, kde se upravují veškeré atributy dotazu standartní cestou.
 
-## Vložení vlastního obsahu dotazu
-![Vložení vlastního obsahu dotazu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_new_content.png)
-
-## Nastavení výchozích hodnot proměnných v dotazu
-![Nastavení výchozích hodnot proměnných v dotazu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_new_variables.png)
+![Druhý krok pro založení nového dotazu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_edit_new_step_2.png)

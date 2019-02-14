@@ -1,4 +1,4 @@
-![Nastavení názvu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_edit_query.png)
+![Nastavení názvu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_edit.png)
 
 Editor dotazu slouží jednak k editování všech vlastností, kterými dotaz disponuje:
 * název

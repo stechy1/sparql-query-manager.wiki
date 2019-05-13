@@ -20,3 +20,9 @@ Pro okamžité uložení slouží tlačítko v pravém spodním rohu. V případ
 
 ## Nastavování parametrů
 U parametrů je situace poněkud komplikovanější. Parametry se odvozují z dotazu. Při změně dotazu (v případě přidání/odebrání parametru) je potřeba nejdříve stisknout tlačítko "aktualizovat". Tím se naleznou nové parametry a staré se označí, že budou při uložení dotazu vymazány. Tlačítkem uložit se uloží veškeré změny stejný způsobem, který je popsaný výše.
+
+## Duplikování dotazu
+Dotaz je možné zduplikovat pomocí tlačítka **Duplikovat**. Tím se vytvoří nový dotaz se všemi parametry stejnými, jako aktuální dotaz. Jediný rozdíl bude v názvu, který bude obsahovat suffix z nastavení, kde lze nastavit, jak se bude rozlišovat zduplikovaný název dotazu.
+
+## Vykonání dotazu
+Po zadání a parametrizování dotazu lze dotaz vykonat. K tomu slouží stejnojmenné tlačítko. Výsledek dotazu se vypíše do spodní části. Dále se výsledek uloží do localStorage, aby se mohl kdykoliv zobrazit. Tlačítkem **zobrazit samostatně** se výsledek posledního dotazu zobrazí v samostatném okně.

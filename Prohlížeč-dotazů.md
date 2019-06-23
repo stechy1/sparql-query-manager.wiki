@@ -21,6 +21,11 @@ Možnosti řazení jsou:
 
 Řadit lze dotazy `vzestupně`/`sestupně`
 
+# Import dotazů
+Import lze zahájit stiskem tlačítka **import**, které zobrazí na výběr, zda-li se při importu přepíše celá lokální databáze, nebo se dotazy pouze "připnou". V případě druhého způsobu se musí řešit kolize.
+
+![Importovací dialog pro řešení kolizních dotazů](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_browser_import.png)
+
 # Popis ikon u položky dotazu
 
 ## Indikátor stavu dotazu

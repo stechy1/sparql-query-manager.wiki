@@ -16,9 +16,6 @@ Veškeré parametry lze libovolně editovat. Uložení změny se vyvolá buď:
  - komponenta ztratí focus
 Pokud nad komponentou zmáčknete `Esc`, změny se zahodí a vrátí se původní hodnota.
 
-![Nastavení názvu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_edit_name.png)
-![Nastavení názvu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_edit_name_error.png)
-
 Pro okamžité uložení slouží tlačítko v pravém spodním rohu. V případě, že časovač již běží, přeruší se běh a vše se okamžitě uloží.
 
 ## Nastavování parametrů

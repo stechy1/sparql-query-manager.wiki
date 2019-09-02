@@ -11,7 +11,10 @@ Editor dotazu slouží jednak k editování všech vlastností, kterými dotaz d
 Dále slouží ke spouštění dotazů.
 
 ## Úprava hodnot
-Vybrané vlastnosti: název, endpoint, popis a parametry lze editovat dvojitým kliknutím na obrázek malé tuštičky. Po poklepání se zobrazí editační okno, do kterého je možné zapsat novou hodnotu. Enterem, nebo stisknutím tlačítka "uložit" se nová hodnota připraví na uložení. Od této doby se spustí časovač, který ve výchozím nastavení trvá 3 vteřiny. Průběh je vidět v horní části obrazovky (nabíhající oranžový proužek). Po této době se veškeré změny zapíší do paměti prohlížeče.
+Veškeré parametry lze libovolně editovat. Uložení změny se vyvolá buď:
+ - stiskem tlačítka `Enter`
+ - komponenta ztratí focus
+Pokud nad komponentou zmáčknete `Esc`, změny se zahodí a vrátí se původní hodnota.
 
 ![Nastavení názvu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_edit_name.png)
 ![Nastavení názvu](https://github.com/stechy1/sparql-query-manager/blob/master/img/sparql_edit_name_error.png)

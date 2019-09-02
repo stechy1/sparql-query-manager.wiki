@@ -19,7 +19,9 @@ Možnosti řazení jsou:
 * počet spuštění
 * datum vytvoření
 
-Řadit lze dotazy `vzestupně`/`sestupně`
+Řadit lze dotazy `vzestupně`/`sestupně`.
+
+V připadě, že se budou dotazy řadit jinak, než abecedně, zobrazí se informace v každém řádku s hodnotou, podle které se dotaz seřadil.
 
 # Import dotazů
 Import lze zahájit stiskem tlačítka **import**, které zobrazí na výběr, zda-li se při importu přepíše celá lokální databáze, nebo se dotazy pouze "připnou". V případě druhého způsobu se musí řešit kolize.

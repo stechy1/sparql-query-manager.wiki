@@ -4,9 +4,9 @@ Pro zobrazení výsledků dotazu je potřeba kliknout v horní liště na tlač�
 
 Každý výsledek si vede několik parametrů. Viditelné parametry jsou:
 * Stav (OK/KO)
+* Název
 * Spuštěno (datum spuštění)
 * Doba běhu (jak dlouho dotaz běžel)
-* Počet řádků (pouze v případě úspěšného dotazu)
 * Počet trojic (pouze v případě úspěšného dotazu)
 
 Po výběru výsledku dotazu se zobrazí podrobný přehled. Nejdříve se zobrazí záložka s tělem dotazu:
